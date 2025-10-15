@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dojonary</title>
+    <style>
+        body {
+            font-family: arial, sans-serif;
+            background-color: rgb(161, 211, 255);
+        }
+        .navbar{
+            background-color: rgb(1, 64, 136);
+            color: white;
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .navbarh1{
+            font-size: 20px;
+        }
+        .navbar input{
+            padding: 5px;
+        }
+        .navbar button {
+            padding: 6px 12px;
+            background-color: lightskyblue;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .navbar button:hover {
+            background-color: rgb(21, 26, 105);
+        }
+        .container {
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+        }
+        .card {
+            background-color: white;
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 15px;
+            width: 250px;
+            box-shadow: 0 2px 6px rgba(0,0, 0, 1);
+        }
+        .card h2{
+            margin: 0;
+        }
+        .card p {
+            font-size: 14px;
+            color: rgb(21, 26, 105);
+        }
+        .contador1 {
+            margin-top: 10px;
+            margin-left: 0;
+            background-color: rgb(21, 26, 105);
+            color: aliceblue;
+            border: 1px solid black;
+            padding: 5px 10px;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+          .contador2 {
+            margin-top: 10px;
+            margin-left: 0;
+            background-color: rgb(21, 26, 105);
+            color: aliceblue;
+            border: 1px solid black;
+            padding: 5px 10px;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+        .like-button:hover {
+            background-color: lightblue;
+        }
+        .side-box {
+            flex: 1;
+            background: white;
+            border: 1px solid black;
+            border-radius: 10px;
+            padding: 15px;
+            height: fit-content;
+            box-shadow: 0 2px 6px rgba(0,0, 0, 1);
+            text-align: center;
+        }
+        .accept-button {
+            margin-top: 10px;
+            background-color: pink;
+            border: none;
+            padding: 8px 15px;
+            cursor: pointer;
+            border-radius: 8px;
+            color: white;
+        }
+        .accept-button:hover {
+            background-color: palevioletred;
+        }
+    </style>
+
+</head>
+
+<body>
+
+
+
+    <div class="navbar">
+        <h1>Dojonary</h1>
+        <input type="text" placeholder="Buscar...">
+    <button onclick="alert('Ya iniciaste sesión')">Login</button>
+    </div>
+
+    <div class="container">
+        <div>
+            <div class="card">
+                <h2>Ninja1</h2>
+                <p>sustantivo</p>
+                <p>Un practicante de ninjutsu.</p>
+                <button id="boton1" class="contador1" onclick="alert('Ninja was liked')">
+                    <h3 id="contador1">0 clics</p>
+                </button>
+            
+
+
+            </div>
+            <div class="card">
+                <h2>Ninja2</h2>
+                <p>sustantivo</p>
+                <p>Un programador que rompe todos los límites.</p>
+                <button id="boton2" class="contador2" onclick="alert('Ninja was liked')">
+                    <h3 id="contador2">0 clics</p>
+                </button>
+            </div>
+        </div>
+
+        <div class="side-box">
+            <h3>DojoNary está definido por TI</h3>
+            <element class="accept-button">
+                <button class="accept-button" onclick="removeBox(this)"> Aceptar</button>
+            </element>
+    </div>
+
+
+     <script>
+        function like(button) {
+            let texto = button.innerText.split("");
+            let numero = parseInt(texto)[0] + 1;
+            button.innerText = numero + "likes";
+        }
+        function removeBox(button) {
+            button.parentElement.remove();
+        }
+    </script>
+
+
+ <script src="./script.js"></script>
+</body>
+</html>
